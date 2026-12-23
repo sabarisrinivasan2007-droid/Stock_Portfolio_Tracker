@@ -1,0 +1,15 @@
+STOCK PORTFOLIO TRACKER
+
+Stock Prices
+
+AAPL : $180 TSLA : $250 GOOGL : $140 AMZN : $170
+
+Portfolio Summary
+
+Enter the quantity of each stock in the Python program to calculate your
+investment.
+
+Total Investment: (calculated when the program is run)
+
+Note: This is a sample output template. The total investment depends on
+the quantities entered.
